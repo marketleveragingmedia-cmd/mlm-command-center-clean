@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>MLM Command Center</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        :root {
+            --green: #1e8e5a;
+            --dark-green: #155d3a;
+            --gold: #c9a441;
+            --top-safe: env(safe-area-inset-top, 0px);
+            --bottom-safe: env(safe-area-inset-bottom, 0px);
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, var(--green) 0%, var(--dark-green) 100%);
+            min-height: 100vh;
+            padding: calc(12px + var(--top-safe)) 16px calc(80px + var(--bottom-safe)) 16px;
+            color: #333;
+        }
+        
+        .container { max-width: 1200px; margin: 0 auto; }
+        
+        .header {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: var(--green);
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        
+        .tagline {
+            color: #374151;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: var(--green);
+            font-size: 20px;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--green);
+        }
+        
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+        
+        .link-card {
+            background: #f9f9f9;
+            padding: 16px;
+            border-radius: 8px;
+            border: 2px solid #e5e5e5;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .link-card:hover {
+            border-color: var(--green);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(30, 142, 90, 0.15);
+        }
+        
+        .link-card h3 {
+            color: var(--green);
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+        
+        .link-card p {
+            color: #666;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        
+        .badge {
+            background: var(--gold);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            display: inline-block;
+            margin-left: 8px;
+        }
+        
+        .badge.coming-soon {
+            background: #999;
+        }
+        
+        .note {
+            background: #FFF9E6;
+            border-left: 4px solid var(--gold);
+            padding: 16px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .note strong {
+            color: var(--gold);
+        }
+        
+        @media (max-width: 768px) {
+            .link-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="header">
+            <h1>MLM Command Center</h1>
+            <p class="tagline">Integrated with Control Board API</p>
+        </div>
+        
+        <div class="note">
+            <strong>🎉 Welcome to Your Clean Command Center!</strong><br>
+            This is your operational hub for managing Cash Flow Marathon campaigns, content and automation. All integrations are ready: PageSprout, QuizForma, Global Control, Letterman, Course Sprout.
+        </div>
+        
+        <!-- Lead Pages Section -->
+        <div class="section">
+            <h2>📄 Lead Pages <span class="badge coming-soon">Coming Soon</span></h2>
+            <p style="margin-bottom: 16px; color: #666;">PageSprout landing pages with lead capture forms (auto-sync to Global Control)</p>
+            
+            <div class="link-grid">
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Cash Flow Marathon (Main)</h3>
+                    <p>General audience lead capture → Quiz redirect</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>High-Risk Trading</h3>
+                    <p>Crypto & stock traders → Community-Powered Residual Income</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>JV & Affiliate Marketers</h3>
+                    <p>Stop chasing commissions → Build residual cash flow</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>No More Clients</h3>
+                    <p>Service providers, coaches → Residual income without clients</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Side Hustlers</h3>
+                    <p>Part-time entrepreneurs → Scale to full-time freedom</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Builder Class</h3>
+                    <p>Infrastructure workers → Financial sovereignty</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Artists & Musicians</h3>
+                    <p>Creatives → Predictable cash flow for your art</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Social Security Trap</h3>
+                    <p>Pre-retirees → True financial security</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>UBI/CBDC Warning</h3>
+                    <p>Financial sovereignty advocates → Self-custody solutions</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Resources Section -->
+        <div class="section">
+            <h2>📚 Resources</h2>
+            
+            <div class="link-grid">
+                <a href="sample-lead-page.html" class="link-card" target="_blank">
+                    <h3>Sample Lead Page</h3>
+                    <p>Preview design for PageSprout landing pages</p>
+                </a>
+                <a href="presentation-scripts.html" class="link-card" target="_blank">
+                    <h3>Presentation Scripts</h3>
+                    <p>NotebookLM slide outlines for all 8 avatars</p>
+                </a>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Quiz Forma Integration <span class="badge coming-soon">Coming Soon</span></h3>
+                    <p>13-question quiz with 3-tier segmentation</p>
+                </div>
+                <div class="link-card" style="opacity: 0.6;">
+                    <h3>Email Workflows <span class="badge coming-soon">Coming Soon</span></h3>
+                    <p>Evergreen 8-week sequences (Global Control)</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Integrations Section -->
+        <div class="section">
+            <h2>🔗 Active Integrations</h2>
+            
+            <div class="link-grid">
+                <div class="link-card">
+                    <h3>✅ Global Control</h3>
+                    <p>43 tags created across 8 groups. Ready for automation.</p>
+                </div>
+                <div class="link-card">
+                    <h3>✅ PageSprout/PopLinks</h3>
+                    <p>Ready to create lead pages via API</p>
+                </div>
+                <div class="link-card">
+                    <h3>✅ QuizForma</h3>
+                    <p>Ready to deploy 13-question quiz</p>
+                </div>
+                <div class="link-card">
+                    <h3>✅ Course Sprout</h3>
+                    <p>Integration active and ready</p>
+                </div>
+                <div class="link-card">
+                    <h3>✅ Letterman</h3>
+                    <p>Newsletter platform integrated</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Documentation Section -->
+        <div class="section">
+            <h2>📋 Documentation</h2>
+            
+            <div class="link-grid">
+                <a href="https://github.com/marketleveragingmedia-cmd/mlm-command-center" class="link-card" target="_blank">
+                    <h3>GitHub Repository</h3>
+                    <p>Source code and documentation (old repo - archived)</p>
+                </a>
+                <div class="link-card">
+                    <h3>✅ Tag Structure Complete</h3>
+                    <p>8 groups, 43 tags. See GC-NEW-TAG-STRUCTURE-COMPLETE.md</p>
+                </div>
+                <div class="link-card">
+                    <h3>✅ Quiz Design</h3>
+                    <p>13 questions, tier routing. See nlc-quiz-final-summary.md</p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

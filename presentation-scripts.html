@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentation Scripts - NotebookLM Slide Outlines | MLM Command Center</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #e0e0e0; background: #0A0A0A; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #1E8E5A 0%, #0D5A3A 100%); padding: 30px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(30, 142, 90, 0.3); }
+        .header h1 { color: white; font-size: 32px; margin-bottom: 10px; }
+        .header p { color: rgba(255,255,255,0.9); font-size: 16px; }
+        .nav-links { margin-bottom: 20px; }
+        .nav-links a { color: #C9A441; text-decoration: none; margin-right: 20px; font-weight: 600; transition: all 0.3s; }
+        .nav-links a:hover { color: #FFD700; }
+        .section-title { font-size: 24px; font-weight: 700; color: #C9A441; margin: 40px 0 20px 0; padding-bottom: 10px; border-bottom: 2px solid #C9A441; }
+        .scripts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .script-card { background: #1A1A1A; border: 2px solid #2A2A2A; border-radius: 12px; padding: 24px; transition: all 0.3s; }
+        .script-card:hover { border-color: #C9A441; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201, 164, 65, 0.2); }
+        .script-card h3 { color: #C9A441; font-size: 20px; margin-bottom: 12px; }
+        .script-card p { color: #B0B0B0; font-size: 14px; margin-bottom: 16px; line-height: 1.5; }
+        .script-meta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+        .meta-tag { background: rgba(30, 142, 90, 0.2); color: #1E8E5A; padding: 4px 12px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+        .script-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; }
+        .btn { padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 13px; transition: all 0.3s; display: inline-block; text-align: center; cursor: pointer; border: none; }
+        .btn-view { background: #1E8E5A; color: white; }
+        .btn-view:hover { background: #156D44; }
+        .btn-copy { background: #C9A441; color: #000; }
+        .btn-copy:hover { background: #b08f2f; }
+        .btn-download { background: #2A2A2A; color: #C9A441; border: 1px solid #C9A441; }
+        .btn-download:hover { background: #C9A441; color: #000; }
+        .btn-disabled { background: #2A2A2A; color: #666; cursor: not-allowed; opacity: 0.5; }
+        .landing-page-link { margin-top: 12px; }
+        .landing-page-link a { color: #C9A441; text-decoration: none; font-size: 13px; font-weight: 600; }
+        .landing-page-link a:hover { color: #FFD700; }
+        .info-box { background: rgba(30, 142, 90, 0.1); border: 2px solid #1E8E5A; border-radius: 8px; padding: 20px; margin-bottom: 30px; }
+        .info-box h3 { color: #C9A441; margin-bottom: 10px; }
+        .info-box p { color: #B0B0B0; line-height: 1.6; }
+        .info-box ul { margin-left: 20px; color: #B0B0B0; }
+        .info-box li { margin-bottom: 8px; }
+        @media (max-width: 768px) {
+            .scripts-grid { grid-template-columns: 1fr; }
+            .script-actions { grid-template-columns: 1fr; }
+            .header h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Presentation Scripts - NotebookLM Slide Outlines</h1>
+            <p>Slide presentation outlines for all audience landing pages. Each outline includes landing page URL for automatic brand color detection in NotebookLM.</p>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">← Back to Command Center</a>
+            <a href="#audience-scripts">Presentation Scripts</a>
+        </div>
+
+        <div class="info-box">
+            <h3>📋 How to Use These Presentation Scripts</h3>
+            <p><strong>Step 1: Access the Outline</strong></p>
+            <ul>
+                <li>Click <strong>"View"</strong> to read the full slide outline in browser</li>
+                <li>Click <strong>"Copy"</strong> to copy the entire outline + landing page URL to clipboard</li>
+                <li>Click <strong>"Download"</strong> to save the .md file locally</li>
+            </ul>
+            
+            <p style="margin-top: 15px;"><strong>Step 2: Create Presentation in NotebookLM</strong></p>
+            <ul>
+                <li>Go to <a href="https://notebooklm.google.com" target="_blank" style="color: #C9A441;">NotebookLM</a></li>
+                <li>Paste the slide outline + landing page URL</li>
+                <li>NotebookLM will auto-detect brand colors from the URL (Foundation Green #1E8E5A, Authority Gold #C9A441)</li>
+                <li>Generate slide presentation</li>
+            </ul>
+            
+            <p style="margin-top: 15px;"><strong>Step 3: Convert to Video</strong></p>
+            <ul>
+                <li>Export slides from NotebookLM</li>
+                <li>Convert slides to video format (slideshow/animation)</li>
+                <li>Embed video on corresponding landing page</li>
+            </ul>
+            
+            <p style="margin-top: 15px; padding: 10px; background: rgba(201, 164, 65, 0.1); border-left: 3px solid #C9A441;"><strong>Why Slides Instead of Cinematic Videos?</strong><br>Slides provide consistent, professional results every time. Cinematic videos were unreliable even with detailed prompts. This format ensures brand consistency across all landing pages.</p>
+        </div>
+
+        <div class="section-title" id="audience-scripts">🎯 Audience Landing Page Presentation Scripts</div>
+        
+        <div class="scripts-grid">
+            <!-- High-Risk Trading -->
+            <div class="script-card">
+                <h3>📈 High-Risk Trading</h3>
+                <p>For crypto & stock traders exhausted from volatility. Pivot blockchain skills toward predictable Cash Flow without the stress.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Crypto Traders</span>
+                    <span class="meta-tag">Stock Traders</span>
+                    <span class="meta-tag">MetaMask Users</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=high-risk-trading-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('high-risk-trading-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('high-risk-trading-slides-outline.md', 'high-risk-trading-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="high-risk-trading-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- No More Clients -->
+            <div class="script-card">
+                <h3>💼 No More Clients</h3>
+                <p>For Service Providers, Coaches and Consultants. Stop chasing clients. Build Residual Cash Flow without the treadmill.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Service Providers</span>
+                    <span class="meta-tag">Coaches</span>
+                    <span class="meta-tag">Consultants</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=no-more-clients-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('no-more-clients-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('no-more-clients-slides-outline.md', 'no-more-clients-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="no-more-clients-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- JV & Affiliate Marketers -->
+            <div class="script-card">
+                <h3>🤝 JV & Affiliate Marketers</h3>
+                <p>For JV partners & affiliate marketers. Stop chasing commissions. Build Residual Cash Flow from your network.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">JV Partners</span>
+                    <span class="meta-tag">Affiliates</span>
+                    <span class="meta-tag">Network Marketers</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=jv-affiliate-marketers-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('jv-affiliate-marketers-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('jv-affiliate-marketers-slides-outline.md', 'jv-affiliate-marketers-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="jv-affiliate-marketers-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- Side Hustlers -->
+            <div class="script-card">
+                <h3>🚀 Side Hustlers</h3>
+                <p>For Side Hustlers ready to scale. Stop trading every hour for every dollar. Build through Community-Powered Cash Flow.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Side Hustlers</span>
+                    <span class="meta-tag">Day Job + Side Hustle</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=side-hustlers-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('side-hustlers-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('side-hustlers-slides-outline.md', 'side-hustlers-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="side-hustlers-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- UBI/CBDC Warning -->
+            <div class="script-card">
+                <h3>🏛️ UBI/CBDC Warning</h3>
+                <p>For people concerned about government digital currency and financial control. Protect Financial Sovereignty through self-custody.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">UBI Aware</span>
+                    <span class="meta-tag">CBDC Concerns</span>
+                    <span class="meta-tag">Self-Custody</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=ubi-cbdc-warning-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('ubi-cbdc-warning-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('ubi-cbdc-warning-slides-outline.md', 'ubi-cbdc-warning-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="ubi-cbdc-warning-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- Builder Class -->
+            <div class="script-card">
+                <h3>🔨 Builder Class</h3>
+                <p>For infrastructure workers and tradespeople. Stop breaking your body for paychecks. Build Residual Cash Flow without physical toll.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Tradespeople</span>
+                    <span class="meta-tag">Blue Collar</span>
+                    <span class="meta-tag">Infrastructure Workers</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=builder-class-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('builder-class-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('builder-class-slides-outline.md', 'builder-class-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="builder-class-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- Artists & Musicians -->
+            <div class="script-card">
+                <h3>🎨 Artists & Musicians</h3>
+                <p>For creatives and musicians. Stop the gig-to-gig struggle. Build Residual Cash Flow without compromising your art.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Artists</span>
+                    <span class="meta-tag">Musicians</span>
+                    <span class="meta-tag">Creatives</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=artists-musicians-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('artists-musicians-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('artists-musicians-slides-outline.md', 'artists-musicians-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="artists-musicians-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+
+            <!-- Social Security Trap -->
+            <div class="script-card">
+                <h3>👴 Social Security Trap</h3>
+                <p>For people approaching retirement. Exposes poverty mindset conditioning. Build Generational Wealth, not subsistence.</p>
+                <div class="script-meta">
+                    <span class="meta-tag">Retirement Planning</span>
+                    <span class="meta-tag">Poverty Mindset</span>
+                    <span class="meta-tag">Wealth Creation</span>
+                </div>
+                <div class="script-actions">
+                    <button class="btn btn-view" onclick="window.open('content-viewer.html?file=social-security-trap-slides-outline.md', '_blank')">👁️ View</button>
+                    <button class="btn btn-copy" onclick="copyScript('social-security-trap-slides-outline.md')">📋 Copy</button>
+                    <button class="btn btn-download" onclick="downloadScript('social-security-trap-slides-outline.md', 'social-security-trap-slides.md')">📥 Download</button>
+                </div>
+                <div class="landing-page-link">
+                    <a href="social-security-trap-primary.html" target="_blank">🔗 View Landing Page →</a>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div style="text-align: center; margin: 60px 0 40px 0;">
+            <a href="index.html" class="btn btn-view" style="padding: 14px 32px; font-size: 16px;">← Back to Command Center</a>
+        </div>
+    </div>
+
+    <script>
+        async function copyScript(filepath) {
+            try {
+                const response = await fetch(filepath);
+                if (!response.ok) throw new Error('Script not found');
+                const text = await response.text();
+                
+                // Extract VIDEO PROMPT section
+                const promptMatch = text.match(/## VIDEO PROMPT FOR NOTEBOOKLM:([\s\S]*?)---/);
+                const promptText = promptMatch ? promptMatch[1].trim() : text;
+                
+                await navigator.clipboard.writeText(promptText);
+                alert('✅ Video prompt copied to clipboard!\n\nNow paste it into NotebookLM along with the landing page URL.');
+            } catch (error) {
+                alert('❌ Error copying script: ' + error.message);
+            }
+        }
+
+        async function copyScriptSection(filepath, section) {
+            try {
+                const response = await fetch(filepath);
+                if (!response.ok) throw new Error('Script not found');
+                const text = await response.text();
+                
+                // Find the section for this audience
+                let sectionText = text;
+                if (section === 'no-more-clients') {
+                    const match = text.match(/## No More Clients Video Prompt([\s\S]*?)(?=## Side Hustlers|$)/);
+                    sectionText = match ? match[1].trim() : text;
+                } else if (section === 'side-hustlers') {
+                    const match = text.match(/## Side Hustlers Video Prompt([\s\S]*?)(?=##|$)/);
+                    sectionText = match ? match[1].trim() : text;
+                }
+                
+                await navigator.clipboard.writeText(sectionText);
+                alert('✅ Video prompt copied to clipboard!\n\nNow paste it into NotebookLM along with the landing page URL.');
+            } catch (error) {
+                alert('❌ Error copying script: ' + error.message);
+            }
+        }
+
+        async function downloadScript(filepath, filename) {
+            try {
+                const response = await fetch(filepath);
+                if (!response.ok) throw new Error('Script not found');
+                const text = await response.text();
+                
+                const blob = new Blob([text], { type: 'text/markdown' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                a.click();
+                URL.revokeObjectURL(url);
+                
+                alert('✅ Script downloaded successfully!');
+            } catch (error) {
+                alert('❌ Error downloading script: ' + error.message);
+            }
+        }
+    </script>
+</body>
+</html>
